@@ -2,7 +2,7 @@
 
 **Applied AI · Software Engineering · Robotics**
 
-I enjoy working at the intersection of AI evaluation, software development and applied engineering. I'm curious about how systems work, what makes them reliable, and how we can make them better. My professional experience includes AI response evaluation and quality assessment, alongside technical projects in Python, computer vision, web applications and numerical simulation.
+I enjoy working at the intersection of AI evaluation, software development and applied engineering. I'm curious about how systems work, what makes them reliable, and how we can make them better. My professional experience in AI evaluation has shaped how I approach engineering: I test assumptions, identify weaknesses and look for measurable improvements.
 
 ## Technical focus
 
