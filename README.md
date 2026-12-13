@@ -6,10 +6,12 @@ I work at the intersection of AI evaluation, software development and applied en
 
 ## Technical focus
 
-- **Applied AI:** model evaluation, coding agents, benchmarking and output quality.
-- **Software engineering:** Python, backend development, databases and automated testing.
-- **Computer vision:** OpenCV, feature detection, image matching and geometric transformations.
-- **Robotics and simulation:** mathematical modelling, numerical methods, MATLAB and Simulink.
+- **AI engineering:** intelligent systems, machine learning, autonomous agents, model evaluation and optimization.
+- **Software engineering:** software architecture, full-stack development, distributed systems, cloud infrastructure and system reliability.
+- **Computer vision and perception:** image processing, visual tracking, spatial perception and sensor fusion.
+- **Robotics and control systems:** robot kinematics and dynamics, autonomous systems, feedback control and embedded systems.
+- **Mechanical and electrical engineering:** mechanical design, electronics, actuators and electromechanical integration.
+- **Computational engineering:** mathematical modelling, numerical methods, system simulation and optimization.
 
 ## Selected engineering projects
 
