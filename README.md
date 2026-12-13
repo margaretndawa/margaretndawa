@@ -2,7 +2,7 @@
 
 **Applied AI · Software Engineering · Robotics**
 
-I enjoy working at the intersection of AI evaluation, software development and applied engineering. I'm curious about how systems work, what makes them reliable, and how we can make them better. My professional experience includes AI output evaluation and quality assessment, alongside engineering projects ranging from real-time visual tracking and database-backed record management to modelling the behaviour of DC motors using experimental data.
+I enjoy working at the intersection of AI evaluation, software development and applied engineering. I'm curious about how systems work, what makes them reliable, and how we can make them better. My background combines professional experience in AI model evaluation and quality assessment with engineering work across backend systems, real-time visual perception and data-driven modelling of physical systems.
 
 ## Technical focus
 
