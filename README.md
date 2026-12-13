@@ -1,28 +1,28 @@
 # Margaret Ndawa
 
-Robotics and Mechatronics student at ITMO University | Applied AI and software engineering
+**Applied AI · Software Engineering · Robotics**
 
-My interests are AI evaluation, reliable software systems, computer vision and engineering simulation. I am building a portfolio of reproducible projects that connect mathematical foundations with practical software development.
+I work across AI evaluation, software development and applied engineering, with a focus on reliable systems, measurable performance and practical problem-solving. My professional experience includes AI response evaluation and quality assessment, alongside technical projects in Python, computer vision, web applications and numerical simulation.
 
-## Selected projects
+## Technical focus
 
-| Project | What it demonstrates | Status |
+- **Applied AI:** model evaluation, coding agents, benchmarking and response quality.
+- **Software engineering:** Python, backend development, databases and automated testing.
+- **Computer vision:** OpenCV, feature detection, image matching and geometric transformations.
+- **Robotics and simulation:** mathematical modelling, numerical methods, MATLAB and Simulink.
+
+## Selected engineering projects
+
+| Project | Overview | Technologies |
 | --- | --- | --- |
-| [Computer vision and marker tracking](https://github.com/margaretndawa/python_lab_8) | Python, OpenCV, feature matching and geometric transformations | Academic project; reproduction work pending |
-| [Travel visit tracker](https://github.com/margaretndawa/python_lab_9) | Flask, SQLAlchemy, SQLite and server-rendered web applications | Academic project |
-| [DC motor modelling](https://github.com/margaretndawa/VPD-Lab-2) | MATLAB, numerical integration, parameter estimation and Simulink | Academic project |
+| [Real-time marker tracking](https://github.com/margaretndawa/python_lab_8) | Webcam-based visual tracking using feature matching, homography estimation and position detection. | Python, OpenCV, NumPy |
+| [Travel visit tracker](https://github.com/margaretndawa/python_lab_9) | Web application for recording and managing travel records with persistent data storage. | Python, Flask, SQLAlchemy, SQLite |
+| [DC motor modelling and simulation](https://github.com/margaretndawa/VPD-Lab-2) | Motor parameter estimation from experimental data and simulation of electrical and mechanical dynamics. | MATLAB, Simulink, numerical methods |
 
-## Current direction
+## Current focus
 
-- AI model and coding-agent evaluation: reproducible tasks, correctness metrics and regression tests.
-- Backend engineering: APIs, data persistence and reliable application design.
-- Robotics and computer vision: mathematical modelling and practical experiments.
-- Open-source development: documented implementations, meaningful contributions and reproducible results.
+Developing reproducible AI evaluation systems and strengthening engineering workflows through automated testing, documented experiments and measurable benchmarks.
 
-These are areas of active development, not claims of completed projects or production expertise.
+## Education
 
-## Learning journey
-
-I started with [web development](https://github.com/margaretndawa/TributePage) and [Python fundamentals](https://github.com/margaretndawa/python_lab_1), then moved into applied engineering, computer vision and web applications. My next focus is building independently testable AI systems.
-
-I aim to document the problem, implementation, setup, tests, results and limitations of each substantial new project so that the work can be evaluated independently.
+Robotics and Mechatronics — ITMO University
