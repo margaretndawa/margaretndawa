@@ -15,9 +15,9 @@ I enjoy working at the intersection of AI evaluation, software development and a
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
-| [Real-time marker tracking](https://github.com/margaretndawa/python_lab_8) | Webcam-based visual tracking using feature matching, homography estimation and position detection. | Python, OpenCV, NumPy |
-| [Travel visit tracker](https://github.com/margaretndawa/python_lab_9) | Web application for recording and managing travel records with persistent data storage. | Python, Flask, SQLAlchemy, SQLite |
-| [DC motor modelling and simulation](https://github.com/margaretndawa/VPD-Lab-2) | Motor parameter estimation from experimental data and simulation of electrical and mechanical dynamics. | MATLAB, Simulink, numerical methods |
+| [Real-time marker tracking](https://github.com/margaretndawa/opencv-marker-tracking) | Webcam-based visual tracking using feature matching, homography estimation and position detection. | Python, OpenCV, NumPy |
+| [Travel visit tracker](https://github.com/margaretndawa/flask-travel-tracker) | Web application for recording and managing travel records with persistent data storage. | Python, Flask, SQLAlchemy, SQLite |
+| [DC motor modelling and simulation](https://github.com/margaretndawa/dc-motor-modelling) | Motor parameter estimation from experimental data and simulation of electrical and mechanical dynamics. | MATLAB, Simulink, numerical methods |
 
 ## Current focus
 
