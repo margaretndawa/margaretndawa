@@ -6,7 +6,7 @@ I work at the intersection of AI evaluation, software development and applied en
 
 ## Technical focus
 
-- **Applied AI:** model evaluation, coding agents, benchmarking and response quality.
+- **Applied AI:** model evaluation, coding agents, benchmarking and output quality.
 - **Software engineering:** Python, backend development, databases and automated testing.
 - **Computer vision:** OpenCV, feature detection, image matching and geometric transformations.
 - **Robotics and simulation:** mathematical modelling, numerical methods, MATLAB and Simulink.
